@@ -1,0 +1,17 @@
+# Sites tracked in Umami
+
+One row per website. Grab the `data-website-id` from **Settings → Websites** in
+the Umami dashboard (or from the tracking snippet it gives you) and paste it in.
+
+| Site | Domain | `data-website-id` |
+| --- | --- | --- |
+| Blur | blur.satyyam.me | _pending_ |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+Paste this snippet just before `</head>` on each site (change only the id):
+
+```html
+<script defer src="https://stats.satyyam.me/script.js" data-website-id="YOUR-ID"></script>
+```

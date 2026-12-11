@@ -1,0 +1,4 @@
+# secrets / local state — never commit
+config.env
+.env
+*.pem

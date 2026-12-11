@@ -1,0 +1,9 @@
+# Caddy reverse proxy for Umami (production: stats.satyyam.me).
+#
+# Caddy obtains and renews the TLS certificate automatically once the domain
+# resolves to this server and ports 80/443 are reachable.
+
+stats.satyyam.me {
+	encode gzip zstd
+	reverse_proxy 127.0.0.1:3000
+}
