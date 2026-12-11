@@ -5,7 +5,7 @@ the Umami dashboard (or from the tracking snippet it gives you) and paste it in.
 
 | Site | Domain | `data-website-id` |
 | --- | --- | --- |
-| Blur | blur.satyyam.me | _pending_ |
+| Blur | blur.satyyam.me | `27405605-0c3b-4882-96ef-5de62558a66f` |
 |  |  |  |
 |  |  |  |
 |  |  |  |
